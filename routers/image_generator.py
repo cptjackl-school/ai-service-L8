@@ -32,8 +32,8 @@ def thumbnail(encoded):
 @image.post("/image")
 def post_image(product: ImageRequest):
     prompt = (
-        f"Photograph the pet supply product {product.name} in its packaging against a plain "
-        f"background for an online store. Product description: {product.description}"
+        f"Photograph the tech product {product.name} out of its packaging against a plain "
+        f"background for a best buy like store. Product description: {product.description}"
     )
     result = generate("images/generations", {"prompt": prompt, "n": 1, "quality": "low"}, image=True)
     try:

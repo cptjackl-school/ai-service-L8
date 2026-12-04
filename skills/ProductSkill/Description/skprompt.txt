@@ -15,33 +15,32 @@ This page
 This material
 [END LIST]
 
-describe the following product sold in a pet supplies store:
-Product name: Mermaid's Mice Trio
-tags: cat, multiple, catnip
+describe the following product sold in a tech store:
+Product name: Nexora Wireless Gaming Mouse
+tags: wireless, gaming, mouse
 +++++
-Entertain your kitty with the Mermaid's Mice Trio. These adorable plush mice are dressed as mermaids and filled with catnip to captivate their curiosity.
+A lightweight wireless gaming mouse with responsive optical tracking, programmable buttons, and customizable RGB lighting.
 
-describe the following product sold in a pet supplies store:
-Product name: Anchors Away Chew Toy
-tags: dog, teeth
+describe the following product sold in a tech store:
+Product name: Soundline Portable Bluetooth Speaker
+tags: protable, bluetooth, speaker
 +++++
-Keep your dog's teeth and gums shipshape with the Anchors Away Chew Toy. Made from durable materials, it satisfies their chewing instincts while promoting dental health.
+A compact waterproof Bluetooth speaker with rich stereo sound, deep bass, and up to 12 hours of battery life.
 
-describe the following product sold in a pet supplies store:
-Product name: Pirate Parrot Teaser Wand
-tags: dog, colorful
+describe the following product sold in a tech store:
+Product name: PClearTone True Wireless Earbuds
+tags: wireless, earbuds
 +++++
-Engage your cat in a playful pursuit with the Pirate Parrot Teaser Wand. The colorful feathers and jingling bells mimic the mischievous charm of a pirate's parrot.
+Comfortable true wireless earbuds with active noise cancellation, touch controls, and a charging case for all-day listening.
 
-
-describe the following product sold in a pet supplies store:
-product name: Seashell Snuggle Bed
-tags: dog, cat, comfort
+describe the following product sold in a tech store:
+product name: PulsePoint Fitness Smartwatch
+tags: smartwatch, fitness, gps
 +++++
-Give your furry friend a cozy spot to curl up with the Seashell Snuggle Bed. Shaped like a seashell, this plush bed provides comfort and relaxation for cats and small dogs.
+A fitness-focused smartwatch with heart-rate tracking, sleep monitoring, GPS, notifications, and a bright always-on display.
 
 
-describe the following product sold in a pet supplies store:
+describe the following product sold in a tech store:
 Product name: {{$name}}
 tags: {{$tags}}
 +++++
