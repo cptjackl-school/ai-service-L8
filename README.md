@@ -13,7 +13,7 @@ pip install -r requirements.txt
 cp routers/.env.example .env
 ```
 
-Edit the private `.env` file for your provider, then start the service.
+Edit the private `.env` file for your provider, then start the service
 
 ```bash
 uvicorn main:app --host 127.0.0.1 --port 5001
